@@ -93,7 +93,7 @@
   .topbar{ position:sticky; top:0; z-index:50; background:color-mix(in srgb, var(--navy) 94%, transparent); backdrop-filter:saturate(140%) blur(10px); border-bottom:1px solid rgba(255,255,255,.08); }
   .topbar-inner{ max-width:var(--maxw); margin-inline:auto; padding-inline:clamp(16px,4vw,40px); display:flex; align-items:center; justify-content:space-between; height:64px; gap:20px; }
   .brand{ display:flex; align-items:center; gap:10px; color:var(--on-navy); text-decoration:none; }
-  .brand-mark{ width:34px; height:34px; flex:none; border-radius:50%; object-fit:cover; background:#fff; }
+  .brand-mark{ width:36px; height:36px; flex:none; object-fit:contain; }
   .brand-word{ font-family:var(--serif); font-weight:600; font-size:1.05rem; }
   .topbar-links{ display:flex; align-items:center; gap:clamp(12px,2vw,24px); font-size:.92rem; font-weight:500; }
   .topbar-links a{ color:var(--on-navy-soft); text-decoration:none; white-space:nowrap; }
@@ -414,7 +414,7 @@
 <nav class="topbar">
   <div class="topbar-inner">
     <a href="/" class="brand">
-      <img class="brand-mark" src="images/logo-persistence.png" alt="" width="260" height="260">
+      <img class="brand-mark" src="images/logo-shell.png" alt="" width="256" height="256">
       <span class="brand-word">Project Persist</span>
     </a>
     <div class="topbar-links">
