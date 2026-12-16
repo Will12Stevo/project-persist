@@ -10,7 +10,7 @@ SITE_URL = "https://projectpersist2028.com"
 ALLOWED_ORIGINS = "https://projectpersist2028.com,https://www.projectpersist2028.com"
 
 # Goals shown on the meters (pounds)
-ROW_GOAL = "64000"
+ROW_GOAL = "80100"
 CHARITY_GOAL = "10000"
 
 # Money raised OUTSIDE Stripe: GoFundMe, sponsors, bank transfers (pounds).

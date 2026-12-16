@@ -780,7 +780,7 @@
     // The donations Worker (see worker/README.md). Same value as API in index.html.
     var API = 'https://persist-donations.projectpersist2028.workers.dev';
     // Shown only if the Worker can't be reached; the live figures come from /api/totals.
-    var ROW_GOAL = 64000, ROW_RAISED = 20280;
+    var ROW_GOAL = 80100, ROW_RAISED = 20280;
     var CHARITY_GOAL = 10000, CHARITY_RAISED = 0;
     var FEE_PCT = 0.015, FEE_FIXED = 0.20;      // Stripe UK standard card pricing
 
@@ -1188,7 +1188,7 @@
       showThanks({
         fund: pc ? 'charity' : 'row', what: pc ? 'Gave to charity' : '3 meals at sea', base: pc ? 25 : 36, total: pc ? 25.59 : 36.76,
         firstName: 'Sam', wallName: 'Sam Example', message: 'Go on you four!', tribute: '', email: 'sam@example.com',
-        fundTotals: pc ? { raised: 1672, goal: 10000 } : { raised: 13316, goal: 64000 }
+        fundTotals: pc ? { raised: 1672, goal: 10000 } : { raised: 13316, goal: 80100 }
       });
     }
     if (params.get('paid') && params.get('session_id')) {

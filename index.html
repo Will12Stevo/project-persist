@@ -477,6 +477,8 @@
   @media (max-width:760px){ .fund-grid{ grid-template-columns:repeat(2,1fr); } }
   @media (max-width:480px){ .fund-grid{ grid-template-columns:1fr; } }
   .fund-cell{ background:var(--surface); padding:22px 20px; }
+  .fund-cell--total{ grid-column:span 2; }
+  @media (max-width:480px){ .fund-cell--total{ grid-column:auto; } }
   .fund-amount{ font-family:var(--mono); font-weight:700; font-size:1.4rem; }
   .fund-label{ margin-top:5px; font-size:.86rem; color:var(--ink-soft); }
   .fund-note{ margin-top:20px; font-size:.9rem; color:var(--ink-soft); max-width:70ch; }
@@ -583,9 +585,9 @@
       <span class="brand-word">Project Persist</span>
       <span class="brand-sub">Atlantic Dash &middot; Jan 2028</span>
     </a>
-    <a href="#sponsor" class="nav-meter" id="nav-meter" aria-label="Fundraising progress: &pound;20,280 raised of &pound;64,000 goal">
-      <span class="nav-meter-amount"><span id="nav-meter-raised" style="font-weight:inherit;color:inherit">&pound;20,280</span> <span id="nav-meter-goal">/ &pound;64k</span></span>
-      <span class="nav-meter-track"><span class="nav-meter-fill" id="nav-meter-fill" style="width:32%"></span></span>
+    <a href="#sponsor" class="nav-meter" id="nav-meter" aria-label="Fundraising progress: &pound;20,280 raised of &pound;80,100 goal">
+      <span class="nav-meter-amount"><span id="nav-meter-raised" style="font-weight:inherit;color:inherit">&pound;20,280</span> <span id="nav-meter-goal">/ &pound;80k</span></span>
+      <span class="nav-meter-track"><span class="nav-meter-fill" id="nav-meter-fill" style="width:25%"></span></span>
     </a>
     <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav-links">
       <span></span><span></span><span></span>
@@ -864,9 +866,9 @@
         </div>
         <div class="fund-meter">
           <div class="fund-meter-label">Raised so far</div>
-          <div class="fund-meter-amount"><span id="fund-raised" style="all:unset">&pound;20,280</span><span id="fund-goal">of &pound;64,000 goal</span></div>
-          <div class="fund-meter-track"><div class="fund-meter-fill" id="fund-fill" style="width:32%"></div></div>
-          <div class="fund-meter-note" id="fund-note">31% of the way to the start line.</div>
+          <div class="fund-meter-amount"><span id="fund-raised" style="all:unset">&pound;20,280</span><span id="fund-goal">of &pound;80,100 goal</span></div>
+          <div class="fund-meter-track"><div class="fund-meter-fill" id="fund-fill" style="width:25%"></div></div>
+          <div class="fund-meter-note" id="fund-note">25% of the way to the start line.</div>
           <a class="fund-meter-link" href="#contact">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20.8 5.6a5 5 0 0 0-7.1 0L12 7.3l-1.7-1.7a5 5 0 1 0-7.1 7.1L12 21.4l8.8-8.7a5 5 0 0 0 0-7.1z"/></svg>
             Become a sponsor
@@ -960,12 +962,17 @@
 
       <h3 class="sub-title">What your support funds</h3>
       <div class="fund-grid">
-        <div class="fund-cell"><div class="fund-amount tabular">&pound;15,000</div><div class="fund-label">Boat charter</div></div>
-        <div class="fund-cell"><div class="fund-amount tabular">&pound;17,000</div><div class="fund-label">Race fees</div></div>
-        <div class="fund-cell"><div class="fund-amount tabular">&pound;15,000</div><div class="fund-label">Shipping</div></div>
-        <div class="fund-cell"><div class="fund-amount tabular">&pound;5,000</div><div class="fund-label">Equipment</div></div>
-        <div class="fund-cell"><div class="fund-amount tabular">&pound;5,000<span style="font-size:.6em; font-weight:400;"> pp</span></div><div class="fund-label">Food</div></div>
-        <div class="fund-cell"><div class="fund-amount tabular">&pound;2,000</div><div class="fund-label">Training courses</div></div>
+        <div class="fund-cell"><div class="fund-amount tabular">&pound;18,000</div><div class="fund-label">Race entry</div></div>
+        <div class="fund-cell"><div class="fund-amount tabular">&pound;2,500</div><div class="fund-label">Race logistics</div></div>
+        <div class="fund-cell"><div class="fund-amount tabular">&pound;4,000</div><div class="fund-label">Flights (Lanzarote / Antigua)</div></div>
+        <div class="fund-cell"><div class="fund-amount tabular">&pound;15,000</div><div class="fund-label">Boat</div></div>
+        <div class="fund-cell"><div class="fund-amount tabular">&pound;12,000</div><div class="fund-label">Boat shipping</div></div>
+        <div class="fund-cell"><div class="fund-amount tabular">&pound;2,000</div><div class="fund-label">Boat transport (UK)</div></div>
+        <div class="fund-cell"><div class="fund-amount tabular">&pound;18,000</div><div class="fund-label">Food &amp; nutrition</div></div>
+        <div class="fund-cell"><div class="fund-amount tabular">&pound;5,000</div><div class="fund-label">Safety kit &amp; equipment</div></div>
+        <div class="fund-cell"><div class="fund-amount tabular">&pound;2,600</div><div class="fund-label">Training &amp; preparation</div></div>
+        <div class="fund-cell"><div class="fund-amount tabular">&pound;1,000</div><div class="fund-label">Fundraising &amp; administration</div></div>
+        <div class="fund-cell fund-cell--total"><div class="fund-amount tabular">&pound;80,100</div><div class="fund-label">Total project budget</div></div>
       </div>
       <p class="fund-note">After the crossing, we'll sell the equipment and any leftover goods, turning those assets into additional donations for our final fundraising total, so as a sponsor, you're contributing twice over.</p>
 
